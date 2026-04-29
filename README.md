@@ -2,7 +2,8 @@
 
 **3D Horror Cooking Simulation Game**
 
----
+<img width="1912" height="815" alt="{33AD3E9A-E4D8-4390-9DCD-7CEA01F11790}" src="https://github.com/user-attachments/assets/a21009f7-0781-422b-9847-864deccac6dc" />
+
 
 ## 🧠 Overview
 
