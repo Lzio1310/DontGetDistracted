@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1c31f2eb62164343ba9c734bc106439, type: 3}
+  m_Name: RawMeat
+  m_EditorClassIdentifier: Assembly-CSharp::CookingSystem.Core.ItemData
+  itemType: 5
+  displayName: RawMeat
+  description: 
+  icon: {fileID: 0}
+  itemPrefab: {fileID: 919132149155446097, guid: e32de1f690e6a00458f4a99167bdb08b, type: 3}
+  canPlaceOnPlate: 1
+  cookTime: 5
+  burnTime: 1e+20
+  itemColor: {r: 1, g: 1, b: 1, a: 1}

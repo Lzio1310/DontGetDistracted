@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d9654b81282d1b46bfb76feac02ebf8, type: 3}
+  m_Name: DayDialogueDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::DayDialogueDatabase
+  dayEntries:
+  - day: 1
+    introFileType: 0
+    introDialogue: {fileID: 4900000, guid: f6fde83c5ebc9414796aa4f4421278c1, type: 3}
+    phoneFileType: 0
+    phoneDialogue: {fileID: 4900000, guid: b33f36292ef243340b77008560104874, type: 3}
+    tvFileType: 0
+    tvDialogue: {fileID: 4900000, guid: f5f568cfe1006be49b6c6610c4597e5d, type: 3}
+  - day: 2
+    introFileType: 0
+    introDialogue: {fileID: 4900000, guid: 4fe91fdc8f5cb544981c181a8b1ed490, type: 3}
+    phoneFileType: 0
+    phoneDialogue: {fileID: 4900000, guid: 663148394f3fe7d459e5471d8daa5aba, type: 3}
+    tvFileType: 0
+    tvDialogue: {fileID: 4900000, guid: 87e28af992d88c145b74b183f64464ee, type: 3}

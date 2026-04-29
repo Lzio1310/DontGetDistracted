@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3153600546209560227
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7056293714925362892, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_Name
+      value: Character_32_Female@Idle Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 575.03534
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.79573
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7685160852756022390, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6477865646449497649, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7056293714925362892, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 527602868505492750}
+  m_SourcePrefab: {fileID: 100100000, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+--- !u!1 &5345538847138572399 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7056293714925362892, guid: 6120f139d61e1974e950e769909f87fa, type: 3}
+  m_PrefabInstance: {fileID: 3153600546209560227}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &527602868505492750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5345538847138572399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36ed13e03211e474a9bd95024a8a8571, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnomalyNPC
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  walkSpeed: 1.5
+  stoppingDistance: 0.5
+  entranceDoor: {fileID: 0}
+  orderCounter: {fileID: 0}
+  assignedTable: {fileID: 0}
+  assignedTrayPlacementPoint: {fileID: 0}
+  waitTimeAtTable: 30
+  leaveAfterServeDelay: 5
+  maxWaitForOrderBeforeLeave: 45
+  maxWaitForFoodBeforeLeave: 45
+  angryReactionDurationBeforeLeave: 1.2
+  navMeshRecoverRadius: 2
+  instantSit: 1
+  alignHipsToSeatPoint: 1
+  seatHeightOffset: 0
+  seatedIdleStateName: Base Layer.Sitting Idle
+  sharedDialogueAsset: {fileID: 0}
+  sharedDialogueFileType: 0
+  anomalyTriggerCommand: ANOMALY_ATTACK_TRIGGER
+  anomalyQuestionAskedCommand: ANOMALY_QUESTION_ASKED
+  anomalyQuestionTriggerCommands:
+  - ANOMALY_Q_WEIRD_FOOD
+  - ANOMALY_Q_BODY
+  - ANOMALY_Q_SOUND
+  - ANOMALY_Q_FEELING
+  anomalyTriggerInkBoolVariable: anomaly_attack_triggered
+  inkIsAnomalyVariable: is_anomaly_customer
+  inkAnomalyQuestionCountVariable: anomaly_question_count
+  inkAnomalyReactionStageVariable: anomaly_reaction_stage
+  inkAnomalyFoodSignVariable: anomaly_sign_food
+  inkAnomalySoundSignVariable: anomaly_sign_sound
+  inkAnomalyBodySignVariable: anomaly_sign_body
+  inkAnomalyEntranceSignVariable: anomaly_sign_entrance
+  randomizeSingleSignOnSpawn: 1
+  hasAbnormalFoodSign: 1
+  hasAnomalySoundSign: 1
+  hasAbnormalBodySign: 1
+  hasEntrancePhenomenonSign: 1
+  randomizeSingleBodyVisual: 1
+  abnormalBodyVisuals: []
+  strangeAudioSource: {fileID: 0}
+  strangeAudioClip: {fileID: 0}
+  strangeAudioClipOptions: []
+  strangeAudioVolume: 0.7
+  entrancePhenomenonPrefab: {fileID: 0}
+  entrancePhenomenonPrefabOptions: []
+  entrancePhenomenonSound: {fileID: 0}
+  entrancePhenomenonSoundOptions: []
+  entrancePhenomenonLifeTime: 4
+  entrancePhenomenonTriggerDistance: 1.2
+  attackAfterQuestionCount: 3
+  chaseSpeed: 3.5
+  attackDistance: 1.6
+  maxChaseDuration: 8
+  playerTag: Player
+  attackAnimationTrigger: Angry

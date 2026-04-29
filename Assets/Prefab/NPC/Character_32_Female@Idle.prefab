@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7867107326686110621
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.43355
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.28328
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.33637
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      propertyPath: m_Name
+      value: Character_32_Female@Idle
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 187374240369791771}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6477865646449497649}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4070481744861763979}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -344203300185020333}
+  m_SourcePrefab: {fileID: 100100000, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+--- !u!1 &7056293714925362892 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+  m_PrefabInstance: {fileID: 7867107326686110621}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &187374240369791771
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7056293714925362892}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 73d47dbb40555b149bc79342bc8e652f, type: 3}
+  m_Controller: {fileID: 9100000, guid: 0304216754dd96b4dac6395a8a43006d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6477865646449497649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7056293714925362892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f217c4eda6e22f41b9568bc736ca824, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CustomerNPCScript
+  navAgent: {fileID: 0}
+  animator: {fileID: 0}
+  walkSpeed: 1.5
+  stoppingDistance: 0.5
+  entranceDoor: {fileID: 0}
+  orderCounter: {fileID: 0}
+  assignedTable: {fileID: 0}
+  assignedTrayPlacementPoint: {fileID: 0}
+  waitTimeAtTable: 30
+  leaveAfterServeDelay: 5
+  navMeshRecoverRadius: 2
+  instantSit: 1
+  alignHipsToSeatPoint: 1
+  seatHeightOffset: 0
+  seatedIdleStateName: Base Layer.Sitting Idle
+--- !u!195 &4070481744861763979
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7056293714925362892}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.1
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 0
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
+--- !u!136 &-344203300185020333
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7056293714925362892}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}

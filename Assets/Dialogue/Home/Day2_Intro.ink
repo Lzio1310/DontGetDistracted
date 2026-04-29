@@ -1,0 +1,1 @@
+Đây là intro day2 #speaker:Player

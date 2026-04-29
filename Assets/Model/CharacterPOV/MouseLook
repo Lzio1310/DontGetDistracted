@@ -1,0 +1,46 @@
+﻿using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class MouseLook : MonoBehaviour
+{
+    [Header("Độ nhạy")]
+    public float mouseSensitivity = 100f;
+    
+    [Header("Giới hạn góc xoay")]
+    public float maxLookUp = 80f;      // Nhìn lên tối đa
+    public float maxLookDown = 80f;    // Nhìn xuống tối đa
+    public float maxTurnAngle = 120f;  // Xoay trái/phải tối đa (mỗi bên 120 độ)
+    
+    [Header("Tham chiếu")]
+    public Transform playerBody;
+
+    private float xRotation;
+    private float yRotation;
+    private float initialYRotation;
+    private const float SENSITIVITY_MULTIPLIER = 0.01f;
+
+    void Start()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        
+        // Lưu góc ban đầu
+        initialYRotation = playerBody != null ? playerBody.eulerAngles.y : 0f;
+        yRotation = initialYRotation;
+    }
+
+    void Update()
+    {
+        if (Mouse.current == null || playerBody == null) return;
+
+        // Lấy input
+        Vector2 mouseDelta = Mouse.current.delta.ReadValue() * mouseSensitivity * SENSITIVITY_MULTIPLIER;
+
+        // Xoay dọc (camera) - giới hạn nhìn lên/xuống
+        xRotation = Mathf.Clamp(xRotation - mouseDelta.y, -maxLookUp, maxLookDown);
+        transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
+
+        // Xoay ngang (player) - giới hạn trái/phải
+        yRotation = Mathf.Clamp(yRotation + mouseDelta.x, initialYRotation - maxTurnAngle, initialYRotation + maxTurnAngle);
+        playerBody.rotation = Quaternion.Euler(0f, yRotation, 0f);
+    }
+}   
